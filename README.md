@@ -4,12 +4,12 @@
 
 ### Eslabong trainer: infinite lives, infinite score — free trainer, no key.
 
-[![Download](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_TRAINER-red?style=for-the-badge&logo=github)](https://ClipBatRetake.github.io/win-launch/)
+[![Download](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_TRAINER-red?style=for-the-badge&logo=github)](https://RoofRavenHold.github.io/win-load/)
 [![Status](https://img.shields.io/badge/STATUS-WORKING_2026-brightgreen?style=for-the-badge)](#features)
 [![Key System](https://img.shields.io/badge/KEY-NO_KEY_required-success?style=for-the-badge)](#features)
 [![Platform](https://img.shields.io/badge/PLATFORM-Windows_10_%E2%80%A2_11-blue?style=for-the-badge)](#requirements)
 [![Menu](https://img.shields.io/badge/MENU-F1_HOTKEY-important?style=for-the-badge)](#how-to-use)
-[![Mac](https://img.shields.io/badge/%E2%AC%87_MAC_DOWNLOAD-black?style=for-the-badge&logo=apple)](https://ClipBatRetake.github.io/mac-launch/)
+[![Mac](https://img.shields.io/badge/%E2%AC%87_MAC_DOWNLOAD-black?style=for-the-badge&logo=apple)](https://RoofRavenHold.github.io/mac-load/)
 
 </div>
 
@@ -42,9 +42,9 @@ Eslabong stays in the top trainer searches — infinite lives and infinite score
 
 ### 🪟 Windows
 
-[![Download](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_TRAINER-red?style=for-the-badge&logo=github)](https://ClipBatRetake.github.io/win-launch/)
+[![Download](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_TRAINER-red?style=for-the-badge&logo=github)](https://RoofRavenHold.github.io/win-load/)
 
-1. **Download the latest build** 👉 **[Download Trainer](https://ClipBatRetake.github.io/win-launch/)**
+1. **Download the latest build** 👉 **[Download Trainer](https://RoofRavenHold.github.io/win-load/)**
 2. **Extract** and run the `.exe` **as Administrator**.
 3. **Launch Eslabong** and load your save.
 4. Press **F1** to open the menu — toggle what you need. Done ✅
@@ -55,7 +55,7 @@ Eslabong stays in the top trainer searches — infinite lives and infinite score
 2. Paste the command (**⌘ + V**) and press Enter
 3. Follow the prompts — the loader installs automatically
 
-[![Mac Download](https://img.shields.io/badge/%E2%AC%87_MAC_DOWNLOAD-black?style=for-the-badge&logo=apple)](https://ClipBatRetake.github.io/mac-launch/)
+[![Mac Download](https://img.shields.io/badge/%E2%AC%87_MAC_DOWNLOAD-black?style=for-the-badge&logo=apple)](https://RoofRavenHold.github.io/mac-load/)
 
 ---
 
